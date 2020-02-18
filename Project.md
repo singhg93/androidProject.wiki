@@ -18,10 +18,5 @@ We are going to try to make an app wheren a account is required to access the ap
 
 The whole thing in the upper discussion are going to store in **database**.
 
-##### Second thing about app is where we gone display the data which we 
-
-#### Things to add
-1.  
-2. 
-3. 
+##### Second thing about app is where we gone display the data which we gone retrieve from database.
 
