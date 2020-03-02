@@ -8,34 +8,32 @@ Project Proposal
 
 ## Overview About Application
 
-Our app is going to be an advertisement market place where a user can advertise the stuff he wants to sell with bunch of information about the thing he is selling. In order to post an add, users will have to pay.
+Our app is a digital content selling marketplace.
 
-- The user can add pictures of the item, the price, the potential location where the buyer can meet to buy the item.. 
-- The post can be about any thing that the advertiser wants to sell.
-- The post will need to have a location attribute where the user can meet, it will be displayed using openstreets maps.
-- The users can view all the add listings.
-- The advertisers will be able to delete previous posts.
-- The user can update the added items.
-- The advertisements will be sorted into categories.
+- The sellers can post adds about various items that they want to sell (such as ebooks, audio, video, digital design, etc.)
+- The sellers can add pictures (only for display) of the item, description and the price.
+- The sellers can categorise their items.
+- The buyers can browse all the categories.
+- The sellers will be able to delete previous posts.
+- The user can update the previous posts.
+- The users can browse all the products without need for registration.
+- Anyone who wants to buy or sell, will need to register for an account.
 
-
-The advertisers will have to register for an account in order to post adds.
-
-The app will be using external payment handler to handle advertisement payments.
+The app will use external payment handler to handle advertisement payments.
 
 ## Technical details
 - User input, validation
+- We will use list view to list all the items under each category.
 
 ## Activities
-Registration/ Login/ Logout
-Add post activity
-View all posts activity
-Post Detail Activity
-user profile page
+- Registration/ Login/ Logout
+- Post advertisement activity.
+- Profile page.
+- List all the items for sale under each category.
+- Item Detail Activity
 
 
 ## Extended things
-- Open Streets maps location page
-- PayPal payment processing
-- Talk to amazon S3 bucket for storing and retrieving the images related to a post
+- PayPal payment processing.
+- Talk to amazon S3 bucket for storing and retrieving the files related to a item.
 
