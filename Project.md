@@ -1,6 +1,8 @@
 Project Proposal
 ================
 
+# Group \# 6
+
 # Group Members
 - Gursewak Singh **300304971**
 - Sajan Kumar **300306508**
