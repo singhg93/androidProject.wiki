@@ -1,13 +1,6 @@
 Project Proposal
 ================
 
-# Group \# 6
-
-# Group Members
-- Gursewak Singh **300304971**
-- Sajan Kumar **300306508**
-- Raman Kumar **300310486**
-
 ## Overview About Application
 
 Our app is a digital content selling marketplace.
